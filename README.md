@@ -74,65 +74,6 @@ Additional tools:
 
 # 💻 Featured Projects
 
-## 💤 Sleep Journal
-
-A web application designed to help users track their sleep habits and improve their daily routines.
-
-**Technologies:**
-
-* Next.js
-* TypeScript
-* Tailwind CSS
-* React
-
----
-
-## 📅 Sacrament Meetings Planner
-
-A Next.js application that manages sacrament meeting programs, including announcements, hymns, prayers, musical numbers, and speakers.
-
-**Technologies:**
-
-* Next.js
-* TypeScript
-* Tailwind CSS
-* API Routes
-
----
-
-## 📋 TaskFlow API
-
-A backend project focused on task management and collaboration.
-
-Features:
-
-* User authentication
-* Projects and tasks management
-* Database integration
-* REST API architecture
-* Swagger documentation
-
-**Technologies:**
-
-* Node.js
-* Express
-* MongoDB
-* PostgreSQL
-
----
-
-## 🛒 Dama Shop
-
-An online store project focused on creating a simple and modern shopping experience.
-
-**Technologies:**
-
-* JavaScript
-* HTML
-* CSS
-* Web development principles
-
----
 
 # 📊 GitHub Statistics
 
