@@ -75,18 +75,6 @@ Additional tools:
 # 💻 Featured Projects
 
 
-# 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=dany-datcom&show_icons=true&theme=tokyonight" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dany-datcom&layout=compact&theme=tokyonight" />
-
-</div>
-
----
-
 # 🌎 Let's Connect
 
 <div>
