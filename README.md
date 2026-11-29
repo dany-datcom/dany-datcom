@@ -81,7 +81,7 @@ Additional tools:
 
 ## Let's Connect
 
-You can reach me through [GitHub](https://github.com/dany-datcom).
+Connect with me on [LinkedIn](https://www.linkedin.com/in/dany-jimenez-051672b4) or explore my [GitHub profile](https://github.com/dany-datcom).
 
 
 
