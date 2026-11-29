@@ -72,10 +72,18 @@ Additional tools:
 
 ---
 
-# 💻 Featured Projects
+## Featured Projects
+
+- [Coffee Finder](https://github.com/dany-datcom/coffee-finder) — A JavaScript and Vite application for finding coffee shops by location, exploring an interactive map, and saving favorites. Uses Google Maps and Geoapify.
+- [Sleep Journal](https://github.com/dany-datcom/sleep-dash-journal) — A team-built full-stack app with authentication, protected pages, and PostgreSQL-backed sleep-entry management, built with Next.js and TypeScript.
+- [Dama Shop](https://github.com/dany-datcom/dama-Shop) — A responsive product catalog built with React and TypeScript. The backend and database integration are still in development; it does not process orders yet.
+- **ParkingView Automation (private)** — End-to-end test automation using Playwright, TypeScript, and the Page Object Model. The repository is private; no public link or internal environment details are included.
+
+## Let's Connect
+
+You can reach me through [GitHub](https://github.com/dany-datcom).
 
 
-# 🌎 Let's Connect
 
 <div>
 
