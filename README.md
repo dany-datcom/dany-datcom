@@ -24,51 +24,19 @@ My goal is to continue growing as a **Software Developer and QA Engineer**, crea
 ## 🛠️ Technologies & Tools
 
 ### Programming Languages
-
-<div>
-<img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="45" height="45"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" title="Python" alt="Python" width="45" height="45"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original.svg" title="Java" alt="Java" width="45" height="45"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="45" height="45"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="45" height="45"/>
-</div>
+TypeScript · JavaScript · C# · Kotlin · Python · Java
 
 ### Frontend Development
-
-<div>
-<img src="https://github.com/devicons/devicon/blob/master/icons/react/react-original.svg" title="React" alt="React" width="45" height="45"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/nextjs/nextjs-original.svg" title="Next.js" alt="Next.js" width="45" height="45"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt="Tailwind CSS" width="45" height="45"/>
-</div>
+HTML5 · CSS3 · React · Next.js · Tailwind CSS · Vite
 
 ### Backend & Databases
+Node.js · Express · ASP.NET Core · PostgreSQL · MongoDB · SQL
 
-<div>
-<img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="45" height="45"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/express/express-original.svg" title="Express" alt="Express" width="45" height="45"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="MongoDB" width="45" height="45"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="45" height="45"/>
-</div>
+### QA & API Testing
+Playwright · k6 · Allure · Postman · JMeter · Swagger
 
-### Tools & Platforms
-
-<div>
-<img src="https://github.com/devicons/devicon/blob/master/icons/git/git-original.svg" title="Git" alt="Git" width="45" height="45"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="45" height="45"/>
-<img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" title="VS Code" alt="VS Code" width="45" height="45"/>
-</div>
-
-Additional tools:
-
-* Git & GitHub
-* Jira
-* Postman
-* JMeter
-* Testiny
-* Swagger API Documentation
-* SQL
-* Agile / Scrum practices
-* Networking fundamentals (CCNA)
+### Tools & Practices
+Git · GitHub · VS Code · Jira · Testiny · Agile / Scrum
 
 ---
 
