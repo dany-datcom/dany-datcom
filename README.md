@@ -85,11 +85,7 @@ You can reach me through [GitHub](https://github.com/dany-datcom).
 
 
 
-<div>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge\&logo=linkedin\&logoColor=white)](YOUR_LINKEDIN)
-
-</div>
 
 ---
 
